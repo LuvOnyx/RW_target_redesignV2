@@ -1,0 +1,41 @@
+@import url('https://cdn.jsdelivr.net/npm/sf-font@1.0.0/stylesheet.min.css');
+@import url('https://site-assets.fontawesome.com/releases/v6.7.2/css/all.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::root {
+  --main-color: #3A85F7;
+}
+
+* {
+  font-family: "SF Pro Display";
+}
+
+* {
+  user-select: none;
+}
+
+body {
+  /* background-color: #505050; */
+  overflow: hidden;
+}
+
+body * {
+  color-scheme: dark;
+  accent-color: "#FF8800";
+}
+
+.no-scroll::-webkit-scrollbar {
+  width: 0;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 50px;
+  background: "#FF8800";
+}
